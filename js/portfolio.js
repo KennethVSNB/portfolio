@@ -25,7 +25,7 @@ kaartje.querySelector('[data-veld="titel"]').textContent = project.titel;
 kaartje.querySelector('[data-veld="samenvatting"]').textContent = project.samenvatting;
 const link = kaartje.querySelector('[data-veld="link"]');
 link.href = project.link;
-link.textContent = "Meer over " + project.titel;
+link.textContent = "Meer info";
 lijst.append(kaartje);
 }
 })
