@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contactpagina - Kenneth Verresen - Student systeem- en netwerkbeheer</title>
     <meta name="description" content="Contactpagina van Kenneth Verresen, student graduaat systeem-en netwerkbeheer aan AP Hogeschool te Antwerpen. Aarzel niet om contact op te nemen.">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://kenneth-verresen.netlify.app/contact.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
@@ -19,35 +21,36 @@
     <script defer src="js/script.js"></script>
 </head>
 <body>
-    <header class="w-full px-4 py-3 flex flex-wrap items-center justify-between border-b
-    border-blue-700 bg-[url(../assets/images/doodle-background-yellow.webp)] bg-cover bg-center">
-        <a href="./index.html"><img src="./assets/images/portfolio-logo-systeem-en-netwerkbeheer.webp" alt="logo systeem en netwerkbeheer" width="100" height="100" class="rounded-full"></a>
-        <input type="checkbox" id="menu-knop" class="peer sr-only" />
-        <label
-            for="menu-knop"
-            class="cursor-pointer rounded-lg border border-blue-500 text-blue-900 bg-yellow-100 px-3 py-2 peer-focus-visible:outline-2 md:hidden" tabindex="0"
-            ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><span class="sr-only">menu</span>
-        </label>
-        <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-            <ul class="flex flex-col md:flex-row bg-blue-200 rounded-lg md:gap-2">
-                <li><a href="index.html" class="block text-gray-700 px-3 py-2 rounded-lg hover:bg-yellow-50">Home</a></li>
-                <li class="group relative">
-                    <a href="portfolio.html" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-yellow-50">Portfolio</a>
-                    <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-yellow-100 p-2 shadow group-hover:block group-focus-within:block">
-                        <li><a href="./project-webwiz.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">WebWiz</a>
-                        </li>
-                        <li><a href="./project-2.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 2</a>
-                        </li>
-                        <li><a href="./project-3.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 3</a>
-                        </li>
-                        <li><a href="./project-4.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 4</a></li>
-                        <li><a href="./project-5.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 5</a></li>
-                        <li><a href="./project-6.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 6</a></li>
-                    </ul>
-                </li>
-                <li><a href="contact.html" aria-current="page" class="block text-blue-800 font-semibold border border-blue-500 bg-yellow-100 px-3 py-2 rounded-lg hover:bg-yellow-50">Contact</a></li>
-            </ul>
-        </nav>
+    <header class="border-b border-blue-700 bg-[url(../assets/images/doodle-background-yellow.webp)] bg-cover bg-center">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between">
+            <a href="./index.html"><img src="./assets/images/portfolio-logo-systeem-en-netwerkbeheer.webp" alt="logo systeem en netwerkbeheer" width="100" height="100" class="rounded-full"></a>
+            <input type="checkbox" id="menu-knop" class="peer sr-only" />
+            <label
+                for="menu-knop"
+                class="cursor-pointer rounded-lg border border-blue-500 text-blue-900 bg-yellow-100 px-3 py-2 peer-focus-visible:outline-2 md:hidden" tabindex="0"
+                ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><span class="sr-only">menu</span>
+            </label>
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row bg-blue-200 rounded-lg md:gap-2">
+                    <li><a href="index.html" class="block text-gray-700 px-3 py-2 rounded-lg hover:bg-yellow-50">Home</a></li>
+                    <li class="group relative">
+                        <a href="portfolio.html" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-yellow-50">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-yellow-100 p-2 shadow md:group-hover:block md:group-focus-within:block">
+                            <li><a href="./project-webwiz.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">WebWiz</a>
+                            </li>
+                            <li><a href="./project-2.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 2</a>
+                            </li>
+                            <li><a href="./project-3.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 3</a>
+                            </li>
+                            <li><a href="./project-4.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 4</a></li>
+                            <li><a href="./project-5.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 5</a></li>
+                            <li><a href="./project-6.html" class="block rounded px-3 py-2 text-blue-700 underline hover:bg-yellow-50">Project 6</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" aria-current="page" class="block text-blue-800 font-semibold border border-blue-500 bg-yellow-100 px-3 py-2 rounded-lg hover:bg-yellow-50">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
     <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-12 my-8">
         <main class="md:col-span-2 w-full">
@@ -146,9 +149,11 @@
             </ul>   
         </aside>
     </div>
-    <footer class="w-full border-t border-blue-700 bg-[url(../assets/images/doodle-background-yellow.webp)] bg-cover bg-center py-10 md:flex justify-between">
-        <p class="px-2"><small>&#169;&nbsp;<span data-jaar>2026</span> Kenneth Verresen</small></p>  
-        <p class="px-2"><small>kenneth.verresen@student.ap.be</small></p>
+    <footer class="border-t border-blue-700 bg-[url(../assets/images/doodle-background-yellow.webp)] bg-cover bg-center py-10">
+        <div class="max-w-6xl mx-auto px-4 md:flex md:flex-wrap items-center justify-between">
+            <p class=""><small>&#169;&nbsp;<span data-jaar>2026</span> Kenneth Verresen</small></p>  
+            <p class=""><small>kenneth.verresen@student.ap.be</small></p>
+        </div>
     </footer>
 </body>
 </html>
